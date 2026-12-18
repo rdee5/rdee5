@@ -5,7 +5,7 @@
 - Recent Projects:
 
 - gridworld RL vs world model - https://colab.research.google.com/drive/1t9-AdyS28G9TzG6xDMX8RZK4MzR81M_6?usp=sharing
--  
+-  Alkhemy - https://colab.research.google.com/drive/1el-7KArSMrpSAzBYk1tSUC9Ybg0_04ZJ?usp=sharing
 - Bank fraud gnn - https://colab.research.google.com/drive/17FwkFcz7yVo1J9bUByRPQzTxt0g7ZVlt?usp=sharing
 
 
