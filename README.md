@@ -1,10 +1,10 @@
 - 👋 Hi, I’m @rdee5
 - 👀 I’m interested in AI for medicine and robotics
-- 🌱 I’m exploring 2 architectures: GNNS and World Models
+- 📖 My programming standards prioritize explainability and adhering to the scientific method. I value parsimony to better examine the essence of how systems learn.
+- 🌱 Recently I’m exploring 2 architectures: GNNS and World Models
 - 💞 Open to collaborate on projects
 
-
-- Run my Recent Demo Projects on Google Colab!
+- Run my Demo Projects on Google Colab!
 
 - RL: gridworld - https://colab.research.google.com/drive/1t9-AdyS28G9TzG6xDMX8RZK4MzR81M_6?usp=sharing
 - WM project version 1 - https://colab.research.google.com/drive/1jDN67d5xt7MiKiYw0zOGgOsqm073Wmz-?usp=sharing
