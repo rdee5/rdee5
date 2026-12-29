@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @rdee5
 - 👀 I’m interested in AI for medicine and robotics
 - 🌱 I’m exploring 2 architectures: GNNS and World Models
-- 🚀 I believe agentic systems will transform drug discovery and more
+- 💞 Open to collaborate on projects
 
 
 - Run my Recent Demo Projects on Google Colab!
