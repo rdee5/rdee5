@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @rdee5
 - 👀 I’m interested in AI for medicine and robotics
-- 📖 My programming standards prioritize explainability and adhering to the scientific method. I value parsimony to better examine the essence of how systems learn.
+- 📖 My programming standards prioritize explainability and parsimony to better examine the essence of how systems learn.
 - 🌱 Recently I’m exploring 2 architectures: GNNS and World Models
 - 💞 Open to collaborate on projects
 
