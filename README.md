@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @rdee5
 - 👀 I’m interested in AI for medicine and robotics
 - 🌱 Lately I’m exploring 2 architectures: GNNS and World Models
-- 🔬 I aim to write parsimonious and explainable code to fundamentally understand how systems learn
-- 💞 Open to collaborate on new projects
+- 🔬 As much as possible, I try to write code that is parsimonious and explainable
+- 💞 I am open to collaborate on a variety of projects
 
 Run my Demo Projects on Google Colab!
 
