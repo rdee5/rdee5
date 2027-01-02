@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @rdee5
-- 👀 I’m interested in AI for oncology and robotics
+- 👀 I’m interested in AI for medicine and robotics
 - 🌱 Lately I’m exploring 2 architectures: GNNS and World Models
 - 🔬 I aim to write code that is parsimonious and explainable
 - 💞 I am open to collaborate on a wide variety of projects
